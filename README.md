@@ -20,6 +20,8 @@ Grateful for the support and initiative by @Databricks, @Codebasics and @indiand
 
 <img width="1080" height="1350" alt="image" src="https://github.com/user-attachments/assets/b8addf2f-2664-46a5-bef9-ae852a70ebb5" />
 
+<img width="915" height="653" alt="image" src="https://github.com/user-attachments/assets/ff91a10c-28ba-4265-b3c6-fae16908e708" />
+
 <img width="1551" height="802" alt="image" src="https://github.com/user-attachments/assets/0721b1a5-f686-4d0b-96d9-363cd62e14fd" />
 
 <img width="957" height="678" alt="image" src="https://github.com/user-attachments/assets/edc1544e-6563-4707-9976-32b8a8925af2" />
